@@ -1,0 +1,25 @@
+---
+name: Validate client assets
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-client-assets-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate assets.json and referenced files
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Run the release validator
+        run: node .codex/skills/tibia-client-release/scripts/validate-release.mjs
