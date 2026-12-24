@@ -1,5 +1,5 @@
 {
-  "version": "15.25.0a00a0",
+  "version": "15.32.fc9100",
   "files": [
     {
       "url": "3rdpartylicences/apache-v2.txt.lzma",
@@ -60,18 +60,18 @@
     {
       "url": "bin/client.en.qm.lzma",
       "localfile": "bin/client.en.qm",
-      "packedhash": "694b443d12b8d4429bd01444b68712f4505204408664c93a7045dbe48c56dd70",
-      "packedsize": 133578,
-      "unpackedhash": "18ee433fbc139999bb2682660c5556fa24535aada7e17ee96b3ef037462c17a2",
-      "unpackedsize": 725716
+      "packedhash": "461de9d40d0bbae39d1e87caec25ba9ff82145d6e8f5e3c0d1c921ed3964eb64",
+      "packedsize": 135779,
+      "unpackedhash": "b1a930eff8f008fecfa40b3411cbeed6712ca187c3acb28d882a10741d322a46",
+      "unpackedsize": 739164
     },
     {
       "url": "bin/client.exe.lzma",
       "localfile": "bin/client.exe",
-      "packedhash": "e0798d92ce74fba4138be1f162f3950ae97172a00d5d80db60891d59cdada02c",
-      "packedsize": 7639079,
-      "unpackedhash": "3898998328bda002b42daa3686310f2db0b56c84f98e1bb72710eac533bae15e",
-      "unpackedsize": 38293968
+      "packedhash": "4865e92445b1176196411c0b9917cc82c7408efe025d4c2aae0492d30840faf0",
+      "packedsize": 7767695,
+      "unpackedhash": "f91465fa709595c89868955e4c50038bd479c2384a9ec3a2a1afcb070a814d81",
+      "unpackedsize": 39214544
     },
     {
       "url": "bin/client_launcher.exe.lzma",
@@ -101,10 +101,10 @@
     {
       "url": "bin/graphics_resources.rcc.lzma",
       "localfile": "bin/graphics_resources.rcc",
-      "packedhash": "618f0c755774f6db77324d84ec231c38264a75de16770659c0b2c736d9845683",
-      "packedsize": 6681963,
-      "unpackedhash": "ab4ac0c90788d33a8647da6e2844761e87c66c22f4be03044176756bd0149674",
-      "unpackedsize": 6869429
+      "packedhash": "bcee6c0724ed9e83e3aee1a18d6d3b810e28d5a13a1a39e5f5b2c40fb141774b",
+      "packedsize": 6536929,
+      "unpackedhash": "7586a61662530ffa70568b80d0db2979d834e6d61b06126f3dd354d27b69173d",
+      "unpackedsize": 6749160
     },
     {
       "url": "bin/qt.conf.lzma",
@@ -11517,9 +11517,9 @@
     {
       "url": "bin/QtQuick/LegacyControls/Qt5LegacyControls.dll.lzma",
       "localfile": "bin/QtQuick/LegacyControls/Qt5LegacyControls.dll",
-      "packedhash": "189750c135b0a280037aaa18968e7118fa14ccab388b0a5387d8098a97581f9f",
-      "packedsize": 181558,
-      "unpackedhash": "6415c07c9f6076456e5e7773bb9b31ef929106be7638d50737a5df96b87480c5",
+      "packedhash": "cecb768a800d43bfcc8faff345e176d8c407a47a48e55a1b6f00e1b546666e7a",
+      "packedsize": 181575,
+      "unpackedhash": "726772d9e4d14ab736a95e848aee92b0192435919e9e93a7fa2dd8161a2243bc",
       "unpackedsize": 697808
     },
     {
